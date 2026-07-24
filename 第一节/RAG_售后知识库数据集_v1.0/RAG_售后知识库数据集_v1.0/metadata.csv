@@ -1,0 +1,12 @@
+﻿doc_id,filename,title,category,version,effective_date,status,recommended_load
+DOC001,return_policy.txt,七天无理由退货规则,退货,V2.0,2026-07-01,现行,是
+DOC002,quality_problem.txt,商品质量问题售后规则,质量问题,V1.1,2026-07-01,现行,是
+DOC003,special_goods.txt,特殊商品售后规则,特殊商品,V1.2,2026-07-01,现行,是
+DOC004,refund_timeline.txt,退款处理时效说明,退款时效,V1.0,2026-07-01,现行,是
+DOC005,exchange_policy.txt,换货处理规则,换货,V1.0,2026-07-01,现行,是
+DOC006,shipping_damage.txt,运输破损与少件处理规则,物流售后,V1.0,2026-07-01,现行,是
+DOC007,order_cancellation.txt,订单取消规则,订单取消,V1.0,2026-07-01,现行,是
+DOC008,refund_method.txt,退款方式说明,退款方式,V1.0,2026-07-01,现行,是
+DOC009,warranty_policy.txt,维修与保修规则,维修保修,V1.0,2026-07-01,现行,是
+DOC010,invoice_and_gifts.txt,发票、赠品与退货规则,发票赠品,V1.0,2026-07-01,现行,是
+DOC011,return_policy_v1_deprecated.txt,七天无理由退货规则,退货,V1.0,2025-01-01,已废止,否
